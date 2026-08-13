@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Remix  HH Goa 2026 — Builder Card Generator",
+  "description": "Generate and share your custom Hacker House Goa 2026 Builder ID Card \u0026 PFP frame (#FrameInGoa).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
